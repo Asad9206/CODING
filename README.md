@@ -63,6 +63,7 @@ My daily coding journey
 | [1882-process-tasks-using-servers](https://github.com/Asad9206/CODING/tree/master/1882-process-tasks-using-servers) |
 | [2029-stone-game-ix](https://github.com/Asad9206/CODING/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Asad9206/CODING/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Asad9206/CODING/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/Asad9206/CODING/tree/master/2747-count-zero-request-servers) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/Asad9206/CODING/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -252,6 +253,7 @@ My daily coding journey
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Asad9206/CODING/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Asad9206/CODING/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Asad9206/CODING/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
 ## Matrix
 |  |
 | ------- |
@@ -279,6 +281,7 @@ My daily coding journey
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Asad9206/CODING/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Asad9206/CODING/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -291,4 +294,16 @@ My daily coding journey
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Asad9206/CODING/tree/master/3884-first-matching-character-from-both-ends) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
