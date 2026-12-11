@@ -115,6 +115,7 @@ My daily coding journey
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Asad9206/CODING/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Asad9206/CODING/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Asad9206/CODING/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Asad9206/CODING/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -297,6 +298,7 @@ My daily coding journey
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Asad9206/CODING/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Asad9206/CODING/tree/master/3983-subsequence-after-one-replacement) |
 ## Eulerian Circuit
 |  |
 | ------- |
