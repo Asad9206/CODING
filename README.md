@@ -26,6 +26,7 @@ My daily coding journey
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Asad9206/CODING/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3524-find-x-value-of-array-i](https://github.com/Asad9206/CODING/tree/master/3524-find-x-value-of-array-i) |
 | [3693-climbing-stairs-ii](https://github.com/Asad9206/CODING/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Asad9206/CODING/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Minimax
 |  |
 | ------- |
@@ -80,6 +81,7 @@ My daily coding journey
 | [3693-climbing-stairs-ii](https://github.com/Asad9206/CODING/tree/master/3693-climbing-stairs-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Asad9206/CODING/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Asad9206/CODING/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Asad9206/CODING/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Asad9206/CODING/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Asad9206/CODING/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Asad9206/CODING/tree/master/3903-smallest-stable-index-i) |
