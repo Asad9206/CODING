@@ -80,6 +80,7 @@ My daily coding journey
 | [3693-climbing-stairs-ii](https://github.com/Asad9206/CODING/tree/master/3693-climbing-stairs-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Asad9206/CODING/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Asad9206/CODING/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Asad9206/CODING/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Asad9206/CODING/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Asad9206/CODING/tree/master/3903-smallest-stable-index-i) |
 ## Hash Table
@@ -161,6 +162,7 @@ My daily coding journey
 | [3411-maximum-subarray-with-equal-products](https://github.com/Asad9206/CODING/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Asad9206/CODING/tree/master/3483-unique-3-digit-even-numbers) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Asad9206/CODING/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Asad9206/CODING/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Union-Find
 |  |
 | ------- |
