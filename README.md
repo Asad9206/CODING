@@ -6,6 +6,7 @@ My daily coding journey
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Asad9206/CODING/tree/master/0319-bulb-switcher) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Asad9206/CODING/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Asad9206/CODING/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1510-stone-game-iv](https://github.com/Asad9206/CODING/tree/master/1510-stone-game-iv) |
@@ -330,4 +331,8 @@ My daily coding journey
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Asad9206/CODING/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
