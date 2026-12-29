@@ -28,6 +28,7 @@ My daily coding journey
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Asad9206/CODING/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/Asad9206/CODING/tree/master/2262-total-appeal-of-a-string) |
 | [3524-find-x-value-of-array-i](https://github.com/Asad9206/CODING/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Asad9206/CODING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/Asad9206/CODING/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Asad9206/CODING/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Minimax
@@ -81,6 +82,7 @@ My daily coding journey
 | [3483-unique-3-digit-even-numbers](https://github.com/Asad9206/CODING/tree/master/3483-unique-3-digit-even-numbers) |
 | [3524-find-x-value-of-array-i](https://github.com/Asad9206/CODING/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Asad9206/CODING/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Asad9206/CODING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/Asad9206/CODING/tree/master/3693-climbing-stairs-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Asad9206/CODING/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Asad9206/CODING/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -144,6 +146,7 @@ My daily coding journey
 ## Bit Manipulation
 |  |
 | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Asad9206/CODING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Asad9206/CODING/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Greedy
 |  |
@@ -310,10 +313,12 @@ My daily coding journey
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Asad9206/CODING/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Asad9206/CODING/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Asad9206/CODING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Asad9206/CODING/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Asad9206/CODING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -339,4 +344,8 @@ My daily coding journey
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Asad9206/CODING/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Asad9206/CODING/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
