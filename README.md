@@ -68,6 +68,7 @@ My daily coding journey
 | [1882-process-tasks-using-servers](https://github.com/Asad9206/CODING/tree/master/1882-process-tasks-using-servers) |
 | [1992-find-all-groups-of-farmland](https://github.com/Asad9206/CODING/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Asad9206/CODING/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Asad9206/CODING/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Asad9206/CODING/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Asad9206/CODING/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Asad9206/CODING/tree/master/2295-replace-elements-in-an-array) |
@@ -96,6 +97,7 @@ My daily coding journey
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Asad9206/CODING/tree/master/1357-apply-discount-every-n-orders) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Asad9206/CODING/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Asad9206/CODING/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Asad9206/CODING/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Asad9206/CODING/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/Asad9206/CODING/tree/master/2747-count-zero-request-servers) |
@@ -126,6 +128,7 @@ My daily coding journey
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Asad9206/CODING/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Asad9206/CODING/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Asad9206/CODING/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Asad9206/CODING/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Asad9206/CODING/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Asad9206/CODING/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Asad9206/CODING/tree/master/2262-total-appeal-of-a-string) |
@@ -165,6 +168,7 @@ My daily coding journey
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Asad9206/CODING/tree/master/1267-count-servers-that-communicate) |
 | [2029-stone-game-ix](https://github.com/Asad9206/CODING/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Asad9206/CODING/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Asad9206/CODING/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Asad9206/CODING/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Simulation
